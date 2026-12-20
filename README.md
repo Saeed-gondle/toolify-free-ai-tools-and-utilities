@@ -162,6 +162,7 @@ Looking for a **free AI writer that doesn't require signup**? Toolify Studio has
 | **AI SOP Generator** | Standard operating procedures | sop generator, create sop, business documentation | [Use Free →](https://toolify.studio/tools/ai-sop-generator) |
 | **AI Product Review** | Generate product reviews | product review generator, review writer, ai review | [Use Free →](https://toolify.studio/tools/ai-product-review-generator) |
 | **AI PDF Chat** | Chat with PDF documents using AI | chat with pdf, ask pdf questions, ai pdf reader | [Use Free →](https://toolify.studio/tools/ai-pdf-chat) |
+| ReMynd | Local photographic memory for your Mac and your AI agents. | - | [remyndai.com](https://remyndai.com) |
 
 ---
 
